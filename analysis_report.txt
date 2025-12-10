@@ -1,0 +1,41 @@
+RESUME ANALYSIS REPORT
+============================================================
+Generated on : 2025-12-10 17:12:14
+Resume file  : D:\new\pythn\resume analyser\resume.txt
+
+Job Description (first 200 chars):
+We are looking for a fresher Software Developer with basic knowledge of Python, HTML, and SQL. 
+The candidate should understand programming fundamentals, problem solving, and basic data structures. 
+G...
+============================================================
+
+[Programming Languages]
+Match: 100.0%
+Required skills in JD    : python, c, html, sql
+Matched skills in resume : python, c, html, sql
+Missing skills           : None
+
+[Tools & Frameworks]
+Match: 0.0%
+Required skills in JD    : git
+Matched skills in resume : None
+Missing skills           : git
+
+[Concepts & CS Fundamentals]
+Match: 0.0%
+Required skills in JD    : data structures, computer networks, database
+Matched skills in resume : None
+Missing skills           : data structures, computer networks, database
+
+[Soft Skills]
+Match: 50.0%
+Required skills in JD    : communication, problem solving
+Matched skills in resume : communication
+Missing skills           : problem solving
+
+------------------------------------------------------------
+Technical score (weighted) : 30.0%
+Soft skills score          : 10.0%
+Overall match score        : 40.0%
+------------------------------------------------------------
+Comment: Weak match – update resume for this role ❌

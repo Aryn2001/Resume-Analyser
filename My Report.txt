@@ -1,0 +1,26 @@
+--- Resume Analyzer Report ---
+
+>> Technical Skills
+Skills in Job Description      : data structures, git, html, python, sql
+Skills in Resume               : css, html, python, sql
+Matching Technical Skills      : html, python, sql
+Technical Skills Match         : 60.0%
+
+>> Soft Skills
+Soft Skills in Job Description : communication, problem solving
+Soft Skills in Resume          : communication
+Matching Soft Skills           : communication
+Soft Skills Match              : 50.0%
+
+>> Overall Score
+Overall Match Score            : 55.0%
+Rating                         : Weak match. Consider updating your resume ❌
+
+>> Suggestions
+Consider adding these technical skills (if you actually have them):
+  - data structures, git
+
+You may also highlight these soft skills (if relevant):
+  - problem solving
+
+End of report.

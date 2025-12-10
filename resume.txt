@@ -1,0 +1,18 @@
+Name: Amit Sharma
+Email: amitsharma@gmail.com
+Mobile: 9876543210
+
+Career Objective:
+To get a job in IT industry and grow my career.
+
+Skills:
+Python, SQL, HTML, CSS, Excel, Data Analysis
+
+Education:
+B.Tech in Computer Science
+
+Projects:
+Resume Analyzer using Python
+
+Strengths:
+Hard working, Quick learner, Good communication
